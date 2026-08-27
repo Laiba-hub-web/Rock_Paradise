@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Top Selling — Rock Paradise</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600,700&display=swap"
+      rel="stylesheet"
+    />
+<link rel="stylesheet" href="../css/topselling.css">
+    <link rel="stylesheet" href="../css/style.css">
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-dark">
+      <div class="container">
+        <a
+          class="navbar-brand brand"
+          href="../index.html"
+          aria-label="Rock Paradise home"
+        >
+          <svg
+            width="30"
+            height="30"
+            viewBox="0 0 24 24"
+            fill="none"
+            aria-hidden="true"
+          >
+            <path
+              d="M12 2L15 8L22 9L17 14L18 21L12 18L6 21L7 14L2 9L9 8L12 2Z"
+              fill="#d4af37"
+            />
+          </svg>
+          Rock Paradise
+        </a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navMain"
+          aria-controls="navMain"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navMain">
+          <ul class="navbar-nav ms-auto align-items-lg-center">
+            <li class="nav-item">
+              <a class="nav-link" href="../index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./category.html">Categories</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./gallery.html">Gallery</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./offer.html">Offers</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="./topselling.html">Top Selling</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./faqs.html">FAQs</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./sitemap.html">Sitemap</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./about.html">About Us</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./contact.html">Contact</a>
+            </li>
+          </ul>
+          <div class="visitor-counter">
+              <i class="fa fa-eye"></i>
+              <span id="visitorCount">0</span> Visitors
+            </div>
+        </div>
+      </div>
+    </nav>
+
+    <header class="py-4">
+      <div class="container">
+        <h2 class="section-title">Top Selling — Most Loved by Customers</h2>
+        <p class="small-muted">
+          Shop our top-rated gemstones and jewelry. Filter, sort, quick-view and
+          add to cart (demo).
+        </p>
+      </div>
+    </header>
+
+    <main class="container mb-5">
+      <div class="row g-3">
+        <!-- Filters -->
+        <aside class="col-lg-3">
+          <div class="panel filters-panel">
+            <h6 class="text-warning mb-2">Filters</h6>
+
+            <label class="form-label small">Search</label>
+            <input
+              id="tsSearch"
+              class="form-control form-control-sm mb-2"
+              placeholder="Search product name"
+            />
+
+            <label class="form-label small">Brand</label>
+            <select id="tsBrand" class="form-select form-select-sm mb-2">
+              <option value="">All brands</option>
+              <option>Swarovski</option>
+              <option>Tiffany</option>
+              <option>Pandora</option>
+              <option>Local</option>
+            </select>
+
+            <label class="form-label small">Category</label>
+            <select id="tsCategory" class="form-select form-select-sm mb-2">
+              <option value="">All categories</option>
+              <option>Diamond</option>
+              <option>Quartz</option>
+              <option>Ruby</option>
+              <option>Sapphire</option>
+              <option>Emerald</option>
+            </select>
+
+            <label class="form-label small">Minimum Rating</label>
+            <select id="tsMinRating" class="form-select form-select-sm mb-2">
+              <option value="">Any</option>
+              <option value="4">4.0+</option>
+              <option value="4.5">4.5+</option>
+            </select>
+
+            <label class="form-label small">Price Range</label>
+            <div class="d-flex gap-2">
+              <input
+                id="tsMinPrice"
+                type="number"
+                class="form-control form-control-sm"
+                placeholder="Min"
+              />
+              <input
+                id="tsMaxPrice"
+                type="number"
+                class="form-control form-control-sm"
+                placeholder="Max"
+              />
+            </div>
+
+            <div class="d-grid mt-3">
+              <button id="tsReset" class="btn btn-outline-light btn-sm">
+                Reset Filters
+              </button>
+            </div>
+          </div>
+        </aside>
+
+        <!-- Products -->
+        <section class="col-lg-9">
+          <div class="d-flex justify-content-between align-items-center mb-2">
+            <div>
+              <small class="small-muted"
+                >Showing <strong id="tsCount">0</strong> items</small
+              >
+            </div>
+            <div class="d-flex gap-2 align-items-center">
+              <label class="small-muted mb-0 me-2">Sort by</label>
+              <select id="tsSort" class="form-select form-select-sm">
+                <option value="popular">Most Popular</option>
+                <option value="price-asc">Price: Low → High</option>
+                <option value="price-desc">Price: High → Low</option>
+                <option value="rating">Top Rated</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="row g-3" id="tsGrid"></div>
+
+          <div class="text-center mt-4">
+            <button id="tsLoadMore" class="btn btn-gold">Load More</button>
+            <button
+              id="tsShowLess"
+              class="btn btn-outline-light"
+              style="display: none"
+            >
+              Show Less
+            </button>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <!-- Quick View Modal -->
+    <div class="modal fade" id="quickView" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content bg-dark text-light">
+          <div class="modal-header border-0">
+            <h5 id="qvTitle" class="modal-title"></h5>
+            <button
+              type="button"
+              class="btn-close btn-close-white"
+              data-bs-dismiss="modal"
+            ></button>
+          </div>
+          <div class="modal-body">
+            <div class="row g-3">
+              <div class="col-md-6">
+                <img id="qvImg" class="quick-view-img rounded" src="" alt="" />
+              </div>
+              <div class="col-md-6">
+                <p id="qvBrand" class="small-muted"></p>
+                <p id="qvCat" class="small-muted"></p>
+                <p id="qvDesc"></p>
+                <div class="mb-2">
+                  <span class="price" id="qvPrice"></span>
+                  <span class="small-muted ms-2" id="qvRating"></span>
+                </div>
+                <div class="d-flex gap-2">
+                  <button id="qvAdd" class="btn btn-gold">Add to Cart</button
+                  ><button
+                    class="btn btn-outline-light"
+                    data-bs-dismiss="modal"
+                  >
+                    Close
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+<!-- FOOTER -->
+    <footer>
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-md-4">
+            <h6 style="color: var(--gold)">Rock Paradise</h6>
+            <p class="small-muted">
+              Natural stones, ethically sourced. Join us in supporting
+              responsible craftsmanship.
+            </p>
+          </div>
+
+          <div class="col-md-4">
+            <h6>Quick links</h6>
+            <ul class="list-unstyled small-muted">
+              <li><a href="categories.html">Categories</a></li>
+              <li><a href="topselling.html">Top Selling</a></li>
+              <li><a href="gallery.html">Gallery</a></li>
+              <li><a href="offers.html">Offers</a></li>
+            </ul>
+          </div>
+
+          <div class="col-md-4">
+            <h6>Support</h6>
+            <ul class="list-unstyled small-muted">
+              <li><a href="faq.html">FAQ</a></li>
+              <li><a href="contact.html">Contact us</a></li>
+              <li><a href="sitemap.html">Sitemap</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="text-center mt-4 small-muted">
+          © <span id="year"></span> Rock Paradise — All rights reserved.
+        </div>
+      </div>
+    </footer>
+
+    <div class="info-bar py-2 text-light">
+  <div class="container d-flex justify-content-between flex-wrap align-items-center">
+    <div class="info-item"><strong>Date:</strong> <span id="infoDate"></span></div>
+    <div class="info-item"><strong>Time:</strong> <span id="infoTime"></span></div>
+    <div class="info-item"><strong>Location:</strong> <span id="infoLocation">Loading...</span></div>
+  </div>
+</div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+      /* Data */
+      const TS_PRODUCTS = [
+        {
+          id: 1,
+          name: "Ruby Necklace",
+          brand: "Tiffany",
+          category: "Ruby",
+          rating: 5,
+          price: 349,
+          desc: "Handcrafted ruby necklace with sterling chain",
+          img: "../images/Ruby-necklace.jpg",
+          pop: 95,
+        },
+        {
+          id: 2,
+          name: "Blue Sapphire Ring",
+          brand: "Swarovski",
+          category: "Sapphire",
+          rating: 4.7,
+          price: 199,
+          desc: "Brilliant cut sapphire in silver setting",
+          img: "../images/BlueSapphireRing.jpg",
+          pop: 88,
+        },
+        {
+          id: 3,
+          name: "Emerald Bracelet",
+          brand: "Pandora",
+          category: "Emerald",
+          rating: 4.5,
+          price: 129,
+          desc: "Elegant emerald links bracelet",
+          img: "../images/EmeraldBracelet.jpg",
+          pop: 82,
+        },
+        {
+          id: 4,
+          name: "Diamond Pendant",
+          brand: "Tiffany",
+          category: "Diamond",
+          rating: 5,
+          price: 599,
+          desc: "Certified diamond pendant with hallmark",
+          img: "../images/diamondpendent.jpeg",
+          pop: 99,
+        },
+        {
+          id: 5,
+          name: "Amethyst Tower",
+          brand: "Pandora",
+          category: "Quartz",
+          rating: 4.6,
+          price: 89,
+          desc: "Large amethyst tower for home decor",
+          img: "../images/Amethyst Tower (Large).jpeg",
+          pop: 76,
+        },
+        {
+          id: 6,
+          name: "Moonstone Sphere",
+          brand: "Local",
+          category: "Crystal",
+          rating: 4.2,
+          price: 39,
+          desc: "Polished moonstone sphere",
+          img: "../images/Moonstone Sphere.jpeg",
+          pop: 70,
+        },
+        {
+          id: 7,
+          name: "Kyanite Blade",
+          brand: "Pandora",
+          category: "Crystal",
+          rating: 4.5,
+          price: 69,
+          desc: "Kyanite specimen blade",
+          img: "../images/Kyanite Blade.jpeg",
+          pop: 64,
+        },
+        {
+          id: 8,
+          name: "Selenite Tower",
+          brand: "Swarovski",
+          category: "Crystal",
+          rating: 4.0,
+          price: 29,
+          desc: "Selenite tower for energy clearing",
+          img: "../images/Selenite Tower.jpeg",
+          pop: 58,
+        },
+        {
+          id: 9,
+          name: "Rose Quartz Tumbles",
+          brand: "Local",
+          category: "Quartz",
+          rating: 4.5,
+          price: 18,
+          desc: "Set of tumbled rose quartz stones",
+          img: "../images/Rose Quartz Tumbles.jpeg",
+          pop: 74,
+        },
+        {
+          id: 10,
+          name: "Sapphire Studs",
+          brand: "Tiffany",
+          category: "Sapphire",
+          rating: 4.8,
+          price: 249,
+          desc: "Classic sapphire stud earrings",
+          img: "../images/Classic sapphire stud earrings.jpg",
+          pop: 86,
+        },
+        {
+          id: 11,
+          name: "Crystal Sphere Set",
+          brand: "Pandora",
+          category: "Crystal",
+          rating: 4.4,
+          price: 79,
+          desc: "Set of three crystal spheres",
+          img: "../images/Crystal Sphere Set.jpg",
+          pop: 60,
+        },
+        {
+          id: 12,
+          name: "Quartz Point (Large)",
+          brand: "Local",
+          category: "Quartz",
+          rating: 4.3,
+          price: 59,
+          desc: "Natural quartz point, polished tip",
+          img: "../images/Quartz Point (Large).jpeg",
+          pop: 65,
+        },
+      ];
+
+      //Total products me se shuru me kitne show karne hain
+let productsToShow = 6;
+
+//  Ye array hamare filtered products store karega
+let filteredProducts = TS_PRODUCTS.slice(); // slice() = copy of full array
+
+// Function: Price ko "$" ke sath show karne ke liye
+function formatPrice(price) {
+  return "$" + Number(price).toFixed(2);
+}
+
+// Function: Page par products dikhane ka kaam karta hai
+function renderProducts(list) {
+  const grid = document.getElementById("tsGrid"); // jahan product cards dikhte hain
+  grid.innerHTML = ""; // pehle purane products hata do
+
+  // sirf utne products lo jitne abhi dikhane hain
+  const currentProducts = list.slice(0, productsToShow);
+
+  // agar koi product nahi mila
+  if (currentProducts.length === 0) {
+    grid.innerHTML =
+      '<div class="col-12"><div class="panel text-center text-warning">No products found.</div></div>';
+    document.getElementById("tsCount").innerText = 0;
+    document.getElementById("tsLoadMore").style.display = "none";
+    document.getElementById("tsShowLess").style.display = "none";
+    return;
+  }
+
+  // har product ke liye ek card banao
+  currentProducts.forEach((product) => {
+    const col = document.createElement("div");
+    col.className = "col-12 col-sm-6 col-md-4";
+
+    // har product ka HTML structure
+    col.innerHTML = `
+      <div class="product-card panel">
+        <img src="${product.img}" alt="${product.name}">
+        <div class="product-body">
+          <h6>${product.name}</h6>
+          <p class="small-muted">${product.brand} • ${product.category}</p>
+
+          <div class="d-flex justify-content-between align-items-center mt-2">
+            <div>
+              <span class="price">${formatPrice(product.price)}</span>
+              <div class="small-muted">${product.rating} ★</div>
+            </div>
+
+            <div class="d-flex flex-column">
+              <button class="btn btn-gold btn-sm mb-2 quickViewBtn" data-id="${product.id}">Quick view</button>
+              <button class="btn btn-outline-light btn-sm addCartBtn" data-id="${product.id}">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    `;
+    grid.appendChild(col);
+  });
+
+  // total count dikhana
+  document.getElementById("tsCount").innerText = list.length;
+
+  // agar aur products bache hain to “Load More” button dikhao
+  document.getElementById("tsLoadMore").style.display =
+    list.length > productsToShow ? "inline-block" : "none";
+
+  // agar 6 se zyada show ho rahe hain to “Show Less” dikhao
+  document.getElementById("tsShowLess").style.display =
+    productsToShow > 6 ? "inline-block" : "none";
+}
+
+/* FILTERS & SORTING SECTION */
+function applyFilters() {
+  // input se values lena
+  const searchText = document.getElementById("tsSearch").value.trim().toLowerCase();
+  const brand = document.getElementById("tsBrand").value;
+  const category = document.getElementById("tsCategory").value;
+  const minRating = Number(document.getElementById("tsMinRating").value || 0);
+  const minPrice = Number(document.getElementById("tsMinPrice").value || 0);
+  const maxPrice = Number(document.getElementById("tsMaxPrice").value || 999999);
+
+  // filtering logic
+  let result = TS_PRODUCTS.slice().filter((p) => {
+    return (
+      (brand ? p.brand === brand : true) && // agar brand select hua hai to match karo
+      (category ? p.category === category : true) && // agar category select hui hai to match karo
+      p.rating >= minRating &&
+      p.price >= minPrice &&
+      p.price <= maxPrice &&
+      (searchText
+        ? p.name.toLowerCase().includes(searchText) ||
+          p.desc.toLowerCase().includes(searchText)
+        : true)
+    );
+  });
+
+  // sorting options
+  const sortBy = document.getElementById("tsSort").value;
+  if (sortBy === "price-asc") result.sort((a, b) => a.price - b.price);
+  else if (sortBy === "price-desc") result.sort((a, b) => b.price - a.price);
+  else if (sortBy === "rating") result.sort((a, b) => b.rating - a.rating);
+  else result.sort((a, b) => b.pop - a.pop); // popularity sort
+
+  // update filtered data and re-render
+  filteredProducts = result;
+  productsToShow = 6;
+  renderProducts(filteredProducts);
+}
+
+/* EVENT LISTENERS (user actions) */
+document.getElementById("tsSearch").addEventListener("input", applyFilters);
+document.getElementById("tsBrand").addEventListener("change", applyFilters);
+document.getElementById("tsCategory").addEventListener("change", applyFilters);
+document.getElementById("tsMinRating").addEventListener("change", applyFilters);
+document.getElementById("tsMinPrice").addEventListener("input", applyFilters);
+document.getElementById("tsMaxPrice").addEventListener("input", applyFilters);
+document.getElementById("tsSort").addEventListener("change", applyFilters);
+
+// RESET FILTERS
+document.getElementById("tsReset").addEventListener("click", () => {
+  // sab input clear karo
+  document.getElementById("tsSearch").value = "";
+  document.getElementById("tsBrand").value = "";
+  document.getElementById("tsCategory").value = "";
+  document.getElementById("tsMinRating").value = "";
+  document.getElementById("tsMinPrice").value = "";
+  document.getElementById("tsMaxPrice").value = "";
+
+  productsToShow = 6;
+  filteredProducts = TS_PRODUCTS.slice();
+  renderProducts(filteredProducts);
+});
+
+//  Load More
+document.getElementById("tsLoadMore").addEventListener("click", () => {
+  productsToShow += 6; // 6 aur dikhane ke liye
+  renderProducts(filteredProducts);
+});
+
+//  Show Less
+document.getElementById("tsShowLess").addEventListener("click", () => {
+  productsToShow = 6; // sirf first 6 hi dikhana
+  renderProducts(filteredProducts);
+});
+
+/*QUICK VIEW & ADD TO CART BUTTONS */
+document.body.addEventListener("click", (e) => {
+  // Quick View Button
+  if (e.target.matches(".quickViewBtn")) {
+    const id = Number(e.target.getAttribute("data-id"));
+    const product = TS_PRODUCTS.find((x) => x.id === id);
+    if (!product) return;
+
+    // modal ke andar product info bharna
+    document.getElementById("qvTitle").innerText = product.name;
+    document.getElementById("qvImg").src = product.img;
+    document.getElementById("qvBrand").innerText = "Brand: " + product.brand;
+    document.getElementById("qvCat").innerText = "Category: " + product.category;
+    document.getElementById("qvDesc").innerText = product.desc;
+    document.getElementById("qvPrice").innerText = formatPrice(product.price);
+    document.getElementById("qvRating").innerText = product.rating + " ★";
+
+    const modal = new bootstrap.Modal(document.getElementById("quickView"));
+    modal.show();
+  }
+
+  // Add to Cart Button
+  if (e.target.matches(".addCartBtn")) {
+    const id = Number(e.target.getAttribute("data-id"));
+    const product = TS_PRODUCTS.find((x) => x.id === id);
+    alert("Added to cart (demo): " + product.name);
+  }
+});
+
+/*  INIT (page load hone par) */
+document.getElementById("year").innerText = new Date().getFullYear(); // footer year update
+filteredProducts = TS_PRODUCTS.slice(); // saare products copy kar lo
+renderProducts(filteredProducts); // page par render karo
+
+
+
+    </script>
+     <script src="../js/script.js"></script>
+  <script src="../js/visitorcount.js"></script>
+  </body>
+</html>

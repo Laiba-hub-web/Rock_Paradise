@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gallery | Rock Paradise</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/gallery.css">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark">
+      <div class="container">
+        <a
+          class="navbar-brand brand"
+          href="../index.html"
+          aria-label="Rock Paradise home"
+        >
+          <svg
+            width="30"
+            height="30"
+            viewBox="0 0 24 24"
+            fill="none"
+            aria-hidden="true"
+          >
+            <path
+              d="M12 2L15 8L22 9L17 14L18 21L12 18L6 21L7 14L2 9L9 8L12 2Z"
+              fill="#d4af37"
+            />
+          </svg>
+          Rock Paradise
+        </a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navMain"
+          aria-controls="navMain"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navMain">
+          <ul class="navbar-nav ms-auto align-items-lg-center">
+            <li class="nav-item">
+              <a class="nav-link" href="../index.html">Home</a></li>
+            <li class="nav-item">
+              <a class="nav-link" href="./category.html">Categories</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="./gallery.html">Gallery</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./offer.html">Offers</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./topselling.html">Top Selling</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./faqs.html">FAQs</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./sitemap.html">Sitemap</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./about.html">About Us</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./contact.html">Contact</a>
+            </li>
+          </ul>
+          <div class="visitor-counter">
+              <i class="fa fa-eye"></i>
+              <span id="visitorCount">0</span> Visitors
+            </div>
+        </div>
+      </div>
+    </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>Our Stunning Collection</h1>
+  </section>
+
+  <!-- Filter Buttons -->
+  <div class="filter-buttons">
+    <button class="active" data-filter="all">All</button>
+    <button data-filter="crystals">Crystals</button>
+    <button data-filter="gemstones">Gemstones</button>
+    <button data-filter="fossils">Fossils</button>
+    <button data-filter="jewelry">Jewelry</button>
+  </div>
+
+  <!-- Gallery Grid -->
+  <div class="container">
+    <div class="gallery-grid" id="galleryGrid">
+      <!-- Gallery Items -->
+    </div>
+  </div>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox">
+    <span class="close-lightbox">&times;</span>
+    <img src="" alt="Preview">
+    <div class="lightbox-caption"></div>
+  </div>
+<!-- FOOTER -->
+    <footer>
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-md-4">
+            <h6 style="color: var(--gold)">Rock Paradise</h6>
+            <p class="small-muted">
+              Natural stones, ethically sourced. Join us in supporting
+              responsible craftsmanship.
+            </p>
+          </div>
+
+          <div class="col-md-4">
+            <h6>Quick links</h6>
+            <ul class="list-unstyled small-muted">
+              <li><a href="categories.html">Categories</a></li>
+              <li><a href="topselling.html">Top Selling</a></li>
+              <li><a href="gallery.html">Gallery</a></li>
+              <li><a href="offers.html">Offers</a></li>
+            </ul>
+          </div>
+
+          <div class="col-md-4">
+            <h6>Support</h6>
+            <ul class="list-unstyled small-muted">
+              <li><a href="faq.html">FAQ</a></li>
+              <li><a href="contact.html">Contact us</a></li>
+              <li><a href="sitemap.html">Sitemap</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="text-center mt-4 small-muted">
+          © <span id="year"></span> Rock Paradise — All rights reserved.
+        </div>
+      </div>
+    </footer>
+
+    <div class="info-bar py-2 text-light">
+  <div class="container d-flex justify-content-between flex-wrap align-items-center">
+    <div class="info-item"><strong>Date:</strong> <span id="infoDate"></span></div>
+    <div class="info-item"><strong>Time:</strong> <span id="infoTime"></span></div>
+    <div class="info-item"><strong>Location:</strong> <span id="infoLocation">Loading...</span></div>
+  </div>
+</div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    // Gallery Data
+    const galleryItems = [
+      { category: "crystals", src: "../images/White Natural Clear Quartz Crystal Cluster, Office Decorations and Home Decor, Birthday Gifts,.jpeg", caption: "Clear Quartz Crystal" },
+      { category: "crystals", src: "../images/Amethyst Cluster.jpeg", caption: "Amethyst Cluster" },
+      { category: "gemstones", src: "../images/EmeraldGemstonePosterpicturemetalprintpaintbyRawbinDisplate.jpeg", caption: "Emerald Gemstone" },
+      { category: "gemstones", src: "../images/Ruby Precious Stone.jpeg", caption: "Ruby Precious Stone" },
+      { category: "fossils", src: "../images/fossil.jpeg", caption: "Ancient Fossil Stone" },
+      { category: "jewelry", src: "../images/Crystal Necklace.jpeg", caption: "Crystal Necklace" },
+      { category: "jewelry", src: "../images/Gold Gem Ring.jpg", caption: "Gold Gem Ring" },
+      { category: "fossils", src: "../images/Dinosaur Fossil.jpg", caption: "Dinosaur Fossil" },
+      { category: "crystals", src: "../images/Rose Quartz.jpg", caption: "Rose Quartz" },
+      { category: "gemstones", src: "../images/Sapphire Blue Stone.jpg", caption: "Sapphire Blue Stone" },
+      { category: "jewelry", src: "../images/Handmade Bracelet.jpg", caption: "Handmade Bracelet" },
+      { category: "fossils", src: "../images/Marine Fossil.jpg", caption: "Marine Fossil" }
+    ];
+
+    const galleryGrid = document.getElementById("galleryGrid");
+    const lightbox = document.getElementById("lightbox");
+    const lightboxImg = lightbox.querySelector("img");
+    const lightboxCaption = lightbox.querySelector(".lightbox-caption");
+
+    // Render Gallery
+    function renderGallery(filter = "all") {
+      galleryGrid.innerHTML = "";
+      const filtered = filter === "all" ? galleryItems : galleryItems.filter(item => item.category === filter);
+      filtered.forEach(item => {
+        const div = document.createElement("div");
+        div.classList.add("gallery-item");
+        div.dataset.category = item.category;
+        div.innerHTML = `
+          <img src="${item.src}" alt="${item.caption}">
+          <div class="overlay"><h5>${item.caption}</h5></div>
+        `;
+        div.addEventListener("click", () => openLightbox(item));
+        galleryGrid.appendChild(div);
+      });
+    }
+
+    // Lightbox Functions
+    function openLightbox(item) {
+      lightbox.style.display = "flex";
+      lightboxImg.src = item.src;
+      lightboxCaption.textContent = item.caption;
+    }
+
+    document.querySelector(".close-lightbox").addEventListener("click", () => {
+      lightbox.style.display = "none";
+    });
+
+    // Filter Buttons
+    document.querySelectorAll(".filter-buttons button").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".filter-buttons button").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        renderGallery(btn.dataset.filter);
+      });
+    });
+
+    // Initial Render
+    renderGallery();
+  </script>
+   <script src="../js/script.js"></script>
+  <script src="../js/visitorcount.js"></script>
+</body>
+</html>

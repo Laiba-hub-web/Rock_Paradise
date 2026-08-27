@@ -1,0 +1,85 @@
+ :root {
+      --dark: #0d0d0d;
+      --gold: #d4af37;
+      --light: #f8f8f8;
+      --gray: #bbb;
+    }
+    /* header {
+      text-align: center;
+      padding: 80px 20px 40px;
+      background: url('https://images.unsplash.com/photo-1526948128573-703ee1aeb6fa?auto=format&fit=crop&w=1400&q=60') center/cover;
+      position: relative;
+    } */
+    .roadmap {
+      position: relative;
+      margin: 100px auto;
+      padding-left: 30px;
+      border-left: 3px solid var(--gold);
+      max-width: 800px;
+    }
+    .roadmap-step {
+      position: relative;
+      margin-bottom: 60px;
+      padding-left: 20px;
+    }
+    .roadmap-step::before {
+      content: "";
+      position: absolute;
+      left: -36px;
+      top: 0;
+      width: 20px;
+      height: 20px;
+      background: var(--gold);
+      border-radius: 50%;
+    }
+    .roadmap-step h4 {
+      color: var(--gold);
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+    .roadmap-step p {
+      color: var(--gray);
+      margin-bottom: 0;
+    }
+    .quick-links {
+      background: #111;
+      padding: 60px 20px;
+      text-align: center;
+    }
+    .quick-links h2 {
+      color: var(--gold);
+      margin-bottom: 30px;
+      font-weight: 600;
+    }
+    .link-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 20px;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+    .link-card {
+      background: #1a1a1a;
+      border: 1px solid #222;
+      padding: 20px;
+      border-radius: 12px;
+      transition: transform .3s, border-color .3s;
+    }
+    .link-card:hover {
+      transform: translateY(-5px);
+      border-color: var(--gold);
+    }
+    .link-card h5 {
+      color: var(--gold);
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+    .link-card a {
+      text-decoration: none;
+      color: var(--gray);
+      display: block;
+    }
+
+    .link-card a:hover {
+      color: var(--gold);
+    }

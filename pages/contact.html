@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | Rock Paradise</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <link rel="stylesheet" href="../css/contact.css">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark">
+      <div class="container">
+        <a
+          class="navbar-brand brand"
+          href="../index.html"
+          aria-label="Rock Paradise home"
+        >
+          <svg
+            width="30"
+            height="30"
+            viewBox="0 0 24 24"
+            fill="none"
+            aria-hidden="true"
+          >
+            <path
+              d="M12 2L15 8L22 9L17 14L18 21L12 18L6 21L7 14L2 9L9 8L12 2Z"
+              fill="#d4af37"
+            />
+          </svg>
+          Rock Paradise
+        </a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navMain"
+          aria-controls="navMain"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navMain">
+          <ul class="navbar-nav ms-auto align-items-lg-center">
+            <li class="nav-item">
+              <a class="nav-link" href="../index.html">Home</a></li>
+            <li class="nav-item">
+              <a class="nav-link" href="./category.html">Categories</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./gallery.html">Gallery</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./offer.html">Offers</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./topselling.html">Top Selling</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./faqs.html">FAQs</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./sitemap.html">Sitemap</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./about.html">About Us</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="./contact.html">Contact</a>
+            </li>
+          </ul>
+          <div class="visitor-counter">
+              <i class="fa fa-eye"></i>
+              <span id="visitorCount">0</span> Visitors
+            </div>
+        </div>
+      </div>
+    </nav>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h1>Contact Us</h1>
+  </section>
+
+  <!-- Contact Section -->
+  <div class="container my-5">
+    <div class="row g-4">
+      <div class="col-md-5">
+        <div class="contact-info">
+          <h3 class="section-title">Get in Touch</h3>
+          <div class="mb-4">
+            <div class="contact-icon"><i class="fa fa-map-marker" style="font-size:30px"></i></div>
+            <p><strong>Address:</strong><br> 123 Crystal Avenue, Rock City, USA</p>
+          </div>
+          <div class="mb-4">
+            <div class="contact-icon"><i class="fa fa-phone" style="font-size:30px"></i></div>
+            <p><strong>Phone:</strong><br> +1 (800) 555-ROCK</p>
+          </div>
+          <div class="mb-4">
+            <div class="contact-icon"><i class="fa fa-envelope" style="font-size:30px"></i></div>
+            <p><strong>Email:</strong><br> support@rockparadise.com</p>
+          </div>
+          <p>Follow us on social media for updates on the newest gemstone arrivals and exclusive offers!</p>
+        </div>
+      </div>
+
+      <div class="col-md-7">
+        <div class="contact-form">
+          <h3 class="section-title">Send Us a Message</h3>
+          <form id="contactForm">
+            <div class="mb-3">
+              <label for="name" class="form-label">Your Name</label>
+              <input type="text" id="name" class="form-control" placeholder="Enter your full name" required>
+            </div>
+            <div class="mb-3">
+              <label for="email" class="form-label">Email Address</label>
+              <input type="email" id="email" class="form-control" placeholder="Enter your email" required>
+            </div>
+            <div class="mb-3">
+              <label for="subject" class="form-label">Subject</label>
+              <input type="text" id="subject" class="form-control" placeholder="Enter subject" required>
+            </div>
+            <div class="mb-3">
+              <label for="message" class="form-label">Message</label>
+              <textarea id="message" rows="5" class="form-control" placeholder="Write your message..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-gold w-100">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <!-- Google Map -->
+    <div class="mt-5">
+      <h3 class="section-title text-center">Our Location</h3>
+      <iframe 
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3023.842542127523!2d-74.00601508459346!3d40.71277577933073!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDDCsDQyJzQ2LjAiTiA3NMKwMDAnMTcuNyJX!5e0!3m2!1sen!2sus!4v1600000000000"
+        allowfullscreen=""
+        loading="lazy"></iframe>
+    </div>
+
+    <!-- FAQ Section -->
+    <div class="faq-section">
+      <h3 class="section-title text-center mb-4">Frequently Asked Questions</h3>
+      <div class="faq-item">
+        <h5>How long does shipping take?</h5>
+        <p>Domestic orders take 3–5 business days, and international orders take 7–10 business days. You’ll receive tracking updates via email.</p>
+      </div>
+      <div class="faq-item">
+        <h5>Are all crystals authentic?</h5>
+        <p>Yes! Every stone is handpicked and verified by experts to ensure authenticity and ethical sourcing.</p>
+      </div>
+      <div class="faq-item">
+        <h5>Do you offer wholesale prices?</h5>
+        <p>We do! For bulk or wholesale inquiries, please contact us directly through the form above or email sales@rockparadise.com.</p>
+      </div>
+      <div class="faq-item">
+        <h5>What payment methods do you accept?</h5>
+        <p>We accept all major credit cards, PayPal, and secure online payment options.</p>
+      </div>
+    </div>
+  </div>
+
+ <!-- FOOTER -->
+    <footer>
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-md-4">
+            <h6 style="color: var(--gold)">Rock Paradise</h6>
+            <p class="small-muted">
+              Natural stones, ethically sourced. Join us in supporting
+              responsible craftsmanship.
+            </p>
+          </div>
+
+          <div class="col-md-4">
+            <h6>Quick links</h6>
+            <ul class="list-unstyled small-muted">
+              <li><a href="categories.html">Categories</a></li>
+              <li><a href="topselling.html">Top Selling</a></li>
+              <li><a href="gallery.html">Gallery</a></li>
+              <li><a href="offers.html">Offers</a></li>
+            </ul>
+          </div>
+
+          <div class="col-md-4">
+            <h6>Support</h6>
+            <ul class="list-unstyled small-muted">
+              <li><a href="faq.html">FAQ</a></li>
+              <li><a href="contact.html">Contact us</a></li>
+              <li><a href="sitemap.html">Sitemap</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="text-center mt-4 small-muted">
+          © <span id="year"></span> Rock Paradise — All rights reserved.
+        </div>
+      </div>
+    </footer>
+
+    <div class="info-bar py-2 text-light">
+  <div class="container d-flex justify-content-between flex-wrap align-items-center">
+    <div class="info-item"><strong>Date:</strong> <span id="infoDate"></span></div>
+    <div class="info-item"><strong>Time:</strong> <span id="infoTime"></span></div>
+    <div class="info-item"><strong>Location:</strong> <span id="infoLocation">Loading...</span></div>
+  </div>
+</div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    // FAQ Toggle
+    document.querySelectorAll('.faq-item h5').forEach(item => {
+      item.addEventListener('click', () => {
+        const p = item.nextElementSibling;
+        p.style.display = (p.style.display === 'block') ? 'none' : 'block';
+      });
+    });
+
+    // Contact Form Demo
+    document.getElementById('contactForm').addEventListener('submit', e => {
+      e.preventDefault();
+      alert('Thank you for reaching out! We’ll get back to you soon.');
+      e.target.reset();
+    });
+  </script>
+   <script src="../js/script.js"></script>
+  <script src="../js/visitorcount.js"></script>
+</body>
+</html>

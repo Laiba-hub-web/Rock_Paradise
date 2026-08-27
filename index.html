@@ -1,0 +1,1067 @@
+  <!DOCTYPE html>
+  <html lang="en">
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Rock Paradise — Natural Crystals & Gemstones</title>
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet" />
+
+    <link rel="stylesheet" href="./css/style.css">
+  </head>
+
+  <body>
+    <!-- NAV -->
+    <nav class="navbar navbar-expand-lg navbar-dark">
+      <div class="container">
+        <a class="navbar-brand brand" href="./index.html" aria-label="Rock Paradise home">
+          <svg width="30" height="30" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M12 2L15 8L22 9L17 14L18 21L12 18L6 21L7 14L2 9L9 8L12 2Z" fill="#d4af37" />
+          </svg>
+          Rock Paradise
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain"
+          aria-controls="navMain" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navMain">
+          <ul class="navbar-nav ms-auto align-items-lg-center">
+            <li class="nav-item ">
+              <a class="nav-link active" href="./index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./pages/category.html">Categories</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./pages/gallery.html">Gallery</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./pages/offer.html">Offers</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./pages/topselling.html">Top Selling</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./pages/faqs.html">FAQs</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./pages/sitemap.html">Sitemap</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./pages/about.html">About Us</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./pages/contact.html">Contact</a>
+            </li>
+          </ul>
+          <div class="visitor-counter">
+            <i class="fa fa-eye"></i>
+            <span id="visitorCount">0</span> Visitors
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- HERO / SLIDES -->
+    <section class="hero" id="home" aria-label="Hero section with slides">
+      <div class="slide"
+        style="background-image: url('./images/multi-colored-gemstone-collection-showcases-natural-beauty-nature-generated-by-ai.jpg');"
+        data-index="1"></div>
+      <div class="slide" style="background-image: url('./images/precious-pink-diamonds-arrangement.jpg');" data-index="2">
+      </div>
+      <div class="slide" style="background-image: url('./images/bg3.jpeg')" data-index="3"></div>
+
+      <div class="overlay">
+        <h1>“From earth’s depths, to your elegance.”</h1>
+        <p>
+          “Every colour tells a tale. Every cut reflects a choice.”
+        </p>
+      </div>
+      <div class="controls" aria-hidden="false" id="heroDots"
+        style="left: 50%; transform: translateX(-50%); bottom: 18px">
+        <!-- dots inserted by JS -->
+      </div>
+    </section>
+    <!-- HERO -->
+    <!-- <header id="hero" class="hero">
+        <div class="hero-inner container text-center">
+          <h1>Handpicked Natural Crystals — Ethically Sourced</h1>
+          <p class="lead">
+            Tumbled stones, clusters, spheres, towers and fine gemstone jewelry —
+            sourced with care from global artisans.
+          </p>
+          <div class="d-flex justify-content-center gap-2 mt-3">
+            <a href="#categories" class="btn btn-gold btn-sm">Shop Categories</a>
+            <a href="#topSelling" class="btn btn-outline-gold btn-sm"
+              >Top Selling</a
+            >
+          </div>
+          <div class="mt-3 small text-muted">
+            Free international shipping on orders over <strong>$100</strong>
+          </div>
+        </div>
+      </header> -->
+
+    <!-- INTRO -->
+    <section id="intro" class="py-4">
+      <div class="container">
+        <div class="panel d-flex flex-column flex-md-row gap-3 align-items-center">
+          <div class="col-md-8 px-0">
+            <h4 style="color: var(--gold); margin-bottom: 6px">
+              Welcome to Rock Paradise
+            </h4>
+            <p class="small-muted mb-0">
+              We bring you authentic, ethically-sourced crystals and gemstones.
+              Handpicked, lovingly packaged, and shipped with care. Explore
+              categories, find your favorites, and filter quickly to the stones
+              you want.
+            </p>
+          </div>
+          <div class="col-md-4 d-flex justify-content-end px-0">
+            <a href="./pages/about.html" class="btn btn-outline-light btn-sm">Learn more about our sourcing</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CATEGORIES -->
+    <section id="categories" class="py-4">
+      <div class="container">
+        <h5 class="section-title text-center" style="color: var(--gold)">
+          Browse by Category
+        </h5>
+        <div class="row g-3 mt-3">
+          <div class="col-6 col-md-2">
+            <div class="category-card panel text-center">
+              <img src="./images/diamond.jpeg" alt="Diamond" />
+              <div class="p-2">
+                <strong>Diamond</strong>
+                <p class="small-muted mb-0">Timeless brilliance</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-6 col-md-2">
+            <div class="category-card panel text-center">
+              <img src="./images/quartz.jpeg" alt="Quartz" />
+              <div class="p-2">
+                <strong>Quartz</strong>
+                <p class="small-muted mb-0">Versatile & powerful</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-6 col-md-2">
+            <div class="category-card panel text-center">
+              <img src="./images/ruby.jpeg" alt="Ruby" />
+              <div class="p-2">
+                <strong>Ruby</strong>
+                <p class="small-muted mb-0">Passion & vitality</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-6 col-md-2">
+            <div class="category-card panel text-center">
+              <img src="./images/Sapphire.jpeg" alt="Sapphire" />
+              <div class="p-2">
+                <strong>Sapphire</strong>
+                <p class="small-muted mb-0">Royal blues</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-6 col-md-2">
+            <div class="category-card panel text-center">
+              <img src="./images/emerald.jpeg" alt="Emerald" />
+              <div class="p-2">
+                <strong>Emerald</strong>
+                <p class="small-muted mb-0">Luxury greens</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-6 col-md-2">
+            <div class="category-card panel text-center">
+              <img src="./images/healingGems.jpeg" alt="Healing crystals" />
+              <div class="p-2">
+                <strong>Healing Crystals</strong>
+                <p class="small-muted mb-0">Meditation & décor</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TOP SELLING with Filters -->
+    <section id="topSelling" class="py-4">
+      <div class="container">
+        <div class="d-flex justify-content-between align-items-start mb-3">
+          <div>
+            <h5 class="section-title mb-0" style="color: var(--gold)">
+              Top Selling
+            </h5>
+            <small class="small-muted">Most loved products by customers</small>
+          </div>
+
+          <!-- mobile filter toggle -->
+          <!-- <div class="d-lg-none">
+            <button class="btn btn-outline-light btn-sm" id="mobileFilterToggle">
+              Filters
+            </button>
+          </div> -->
+        </div>
+
+        <div class="row g-3">
+          <!-- FILTERS: sidebar on lg, collapsible on mobile -->
+          <aside class="col-lg-3">
+            <div class="panel filters  d-lg-block">
+              <h6 class="text-warning mb-2">Filters</h6>
+
+              <label class="form-label small">Brand</label>
+              <div class="mb-2">
+                <div class="form-check">
+                  <input class="form-check-input brand-check" type="checkbox" id="b1" value="Swarovski" /><label
+                    class="form-check-label" for="b1"> Swarovski</label>
+                </div>
+                <div class="form-check">
+                  <input class="form-check-input brand-check" type="checkbox" id="b2" value="Tiffany" /><label
+                    class="form-check-label" for="b2"> Tiffany</label>
+                </div>
+                <div class="form-check">
+                  <input class="form-check-input brand-check" type="checkbox" id="b3" value="Pandora" /><label
+                    class="form-check-label" for="b3"> Pandora</label>
+                </div>
+                <div class="form-check">
+                  <input class="form-check-input brand-check" type="checkbox" id="b4" value="Local" /><label
+                    class="form-check-label" for="b4">
+                    Local Artisan</label>
+                </div>
+              </div>
+
+              <label class="form-label small">Color</label>
+              <div class="d-flex flex-wrap gap-2 mb-2">
+                <button class="chip small" data-color="">Any</button>
+                <button class="chip small" data-color="Clear">Clear</button>
+                <button class="chip small" data-color="Pink">Pink</button>
+                <button class="chip small" data-color="Blue">Blue</button>
+                <button class="chip small" data-color="Green">Green</button>
+                <button class="chip small" data-color="Red">Red</button>
+              </div>
+
+              <label class="form-label small">Size</label>
+              <select id="sizeFilter" class="form-select form-select-sm mb-2">
+                <option value="">Any</option>
+                <option>Small</option>
+                <option>Medium</option>
+                <option>Large</option>
+              </select>
+
+              <label class="form-label small">Minimum Rating</label>
+              <select id="ratingFilter" class="form-select form-select-sm mb-2">
+                <option value="">Any</option>
+                <option value="4">4.0+</option>
+                <option value="4.5">4.5+</option>
+                <option value="4.8">4.8+</option>
+              </select>
+
+              <div class="d-grid mt-2">
+                <button id="resetFilters" class="btn btn-outline-light btn-sm">
+                  Reset Filters
+                </button>
+              </div>
+
+              <hr class="my-3" />
+              <small class="small-muted">Showing <strong id="resultCount">0</strong> items</small>
+            </div>
+
+            <!-- mobile collapsible filters (hidden on lg) -->
+            <div id="mobileFilters" class="collapse mt-2">
+              <div class="panel">
+                <h6 class="text-warning mb-2">Filters</h6>
+
+                <label class="form-label small">Brand</label>
+                <div class="mb-2">
+                  <div class="form-check">
+                    <input class="form-check-input brand-check" type="checkbox" id="mb1" value="Swarovski" /><label
+                      class="form-check-label" for="mb1">
+                      Swarovski</label>
+                  </div>
+                  <div class="form-check">
+                    <input class="form-check-input brand-check" type="checkbox" id="mb2" value="Tiffany" /><label
+                      class="form-check-label" for="mb2"> Tiffany</label>
+                  </div>
+                  <div class="form-check">
+                    <input class="form-check-input brand-check" type="checkbox" id="mb3" value="Pandora" /><label
+                      class="form-check-label" for="mb3"> Pandora</label>
+                  </div>
+                  <div class="form-check">
+                    <input class="form-check-input brand-check" type="checkbox" id="mb4" value="Local" /><label
+                      class="form-check-label" for="mb4">
+                      Local Artisan</label>
+                  </div>
+                </div>
+
+                <label class="form-label small">Color</label>
+                <div class="d-flex flex-wrap gap-2 mb-2">
+                  <button class="chip small" data-color="">Any</button>
+                  <button class="chip small" data-color="Clear">Clear</button>
+                  <button class="chip small" data-color="Pink">Pink</button>
+                  <button class="chip small" data-color="Blue">Blue</button>
+                  <button class="chip small" data-color="Green">Green</button>
+                  <button class="chip small" data-color="Red">Red</button>
+                </div>
+
+                <label class="form-label small">Size</label>
+                <select id="mSizeFilter" class="form-select form-select-sm mb-2">
+                  <option value="">Any</option>
+                  <option>Small</option>
+                  <option>Medium</option>
+                  <option>Large</option>
+                </select>
+
+                <label class="form-label small">Minimum Rating</label>
+                <select id="mRatingFilter" class="form-select form-select-sm mb-2">
+                  <option value="">Any</option>
+                  <option value="4">4.0+</option>
+                  <option value="4.5">4.5+</option>
+                  <option value="4.8">4.8+</option>
+                </select>
+
+                <div class="d-flex gap-2">
+                  <button id="mApply" class="btn btn-gold btn-sm flex-grow-1">
+                    Apply
+                  </button>
+                  <button id="mReset" class="btn btn-outline-light btn-sm">
+                    Reset
+                  </button>
+                </div>
+              </div>
+            </div>
+          </aside>
+
+          <!-- PRODUCTS grid -->
+          <div class="col-lg-9">
+            <div class="row g-3" id="productGrid"></div>
+          </div>
+
+          <!-- ===== Modal ===== -->
+          <div class="modal fade" id="quickView" tabindex="-1" aria-hidden="true">
+            <div class="modal-dialog modal-lg modal-dialog-centered">
+              <div class="modal-content">
+                <div class="modal-header border-0">
+                  <h5 id="qvTitle" class="modal-title"></h5>
+                  <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                  <div class="row g-3 align-items-center">
+                    <div class="col-md-6">
+                      <img id="qvImg" class="quick-view-img" src="" alt="" />
+                    </div>
+                    <div class="col-md-6">
+                      <p id="qvBrand" class="small-muted"></p>
+                      <p id="qvCat" class="small-muted"></p>
+                      <p id="qvDesc"></p>
+                      <div class="mb-2">
+                        <span class="price" id="qvPrice"></span>
+                        <span class="small-muted ms-2" id="qvRating"></span>
+                      </div>
+                      <button class="btn btn-gold btn-sm addCartBtn" data-id="${p.id}"> Add to cart </button>
+                      <button class="btn btn-outline-light" data-bs-dismiss="modal">
+                        Close
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+
+          <!-- <div class="text-center mt-3">
+                <button id="loadMore" class="btn btn-outline-light btn-sm">
+                  Load more
+                </button>
+              </div> -->
+          <div class="text-center mt-4">
+            <button id="loadMore" class="btn btn-gold">Load More</button>
+            <button id="showLess" class="btn btn-outline-light" style="display: none">
+              Show Less
+            </button>
+          </div>
+        </div>
+      </div>
+      </div>
+    </section>
+
+    <!-- NEW ARRIVALS -->
+    <section id="newArrivals" class="py-4">
+      <div class="container">
+        <h5 class="section-title text-center" style="color: var(--gold)">
+          New Arrivals
+        </h5>
+        <div class="row g-3 mt-3">
+          <div class="col-md-4">
+            <div class="product-card panel">
+              <img src="./images/Rose Quartz Tumbles.jpeg" alt="Rose Quartz Set" />
+              <div class="product-meta">
+                <h6 class="mb-1">Rose Quartz Tumbles — Set</h6>
+                <div class="small-muted">Brand: Local</div>
+                <div class="d-flex justify-content-between align-items-center mt-2">
+                  <div class="price">$16.00</div>
+                  <div class="rating">★★★★☆</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="product-card panel">
+              <img src="./images/Blue Sapphire Cabochon.webp" alt="Blue Sapphire" />
+              <div class="product-meta">
+                <h6 class="mb-1">Blue Sapphire Cabochon</h6>
+                <div class="small-muted">Brand: Tiffany</div>
+                <div class="d-flex justify-content-between align-items-center mt-2">
+                  <div class="price">$299.00</div>
+                  <div class="rating">★★★★★</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="product-card panel">
+              <img src="./images/Amethyst Tower (Large).jpeg" alt="Amethyst Tower" />
+              <div class="product-meta">
+                <h6 class="mb-1">Amethyst Tower (Large)</h6>
+                <div class="small-muted">Brand: Pandora</div>
+                <div class="d-flex justify-content-between align-items-center mt-2">
+                  <div class="price">$89.00</div>
+                  <div class="rating">★★★★☆</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- OFFERS -->
+    <section id="offers" class="py-4">
+      <div class="container">
+        <h5 class="section-title text-center" style="color: var(--gold)">
+          Current Offers
+        </h5>
+        <div class="row g-3 mt-3">
+          <div class="col-md-4">
+            <div class="offer-card">
+              <h6 style="color: var(--gold)">20% Off Ruby Collections</h6>
+              <p class="small-muted mb-0">
+                Limited-time launch discount on handpicked ruby jewelry.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="offer-card">
+              <h6 style="color: var(--gold)">
+                Buy 2 Get 1 Free - Quartz Towers
+              </h6>
+              <p class="small-muted mb-0">
+                Mix & match selected quartz towers and get the lowest-priced for
+                free.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="offer-card">
+              <h6 style="color: var(--gold)">Free Shipping $100+</h6>
+              <p class="small-muted mb-0">
+                Enjoy complimentary tracked shipping worldwide on orders over
+                $100.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY PREVIEW -->
+    <section class="py-4">
+      <div class="container">
+        <h5 class="section-title text-center" style="color: var(--gold)">
+          Gallery Preview
+        </h5>
+
+        <!--  Centered Row -->
+        <div class="row g-2 mt-3 justify-content-center">
+          <div class="col-6 col-md-3">
+            <img class="gallery-thumb" src="./images/BlueSapphireRing.jpg" alt="" />
+          </div>
+          <div class="col-6 col-md-3">
+            <img class="gallery-thumb" src="./images/RubyNecklace.jpg" alt="" />
+          </div>
+          <div class="col-6 col-md-3">
+            <img class="gallery-thumb" src="./images/EmeraldBracelet.jpg" alt="" />
+          </div>
+          <div class="col-6 col-md-3">
+            <img class="gallery-thumb" src="./images/BlueSapphireRing.jpg" alt="" />
+          </div>
+        </div>
+
+        <div class="text-center mt-3">
+          <a href="./pages/gallery.html" class="btn btn-outline-gold btn-sm">
+            View Full Gallery
+          </a>
+        </div>]
+      </div>
+    </section>
+
+    <!-- REVIEWS -->
+    <section id="reviews" class="py-4">
+      <div class="container">
+        <h5 class="section-title text-center" style="color: var(--gold)">
+          Customer Reviews
+        </h5>
+        <div class="row g-3 mt-3">
+          <div class="col-md-4">
+            <div class="testimonial">
+              <strong>Amelia R.</strong>
+              <div class="small-muted">Verified buyer</div>
+              <p class="mt-2">
+                "Beautiful aura quartz cluster — packaging was secure and
+                delivery fast. Highly recommended!"
+              </p>
+              <div class="rating">★★★★☆ • 4.6</div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="testimonial">
+              <strong>Jonas K.</strong>
+              <div class="small-muted">Verified buyer</div>
+              <p class="mt-2">
+                "High-quality sapphire cabochon. Colors are vivid and exactly as
+                pictured."
+              </p>
+              <div class="rating">★★★★★ • 4.9</div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="testimonial">
+              <strong>Saira M.</strong>
+              <div class="small-muted">Verified buyer</div>
+              <p class="mt-2">
+                "Lovely customer service — exchanged a pendant quickly.
+                Supportive team."
+              </p>
+              <div class="rating">★★★★☆ • 4.5</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SNIPPET & NEWSLETTER -->
+    <section class="py-4 bg-transparent">
+      <div class="container">
+        <div class="panel d-flex flex-column flex-md-row justify-content-between gap-3 align-items-center">
+          <div>
+            <h6 style="color: var(--gold); margin-bottom: 6px">Contact</h6>
+            <p class="small-muted mb-0">
+              Email:
+              <a href="mailto:info@rockparadise.example">info@rockparadise.example</a>
+              | Phone: +92 345 6789012
+            </p>
+            <p class="small-muted mb-0">Address: 123 Gem Lane, Crystal City</p>
+          </div>
+
+          <form id="subscribeForm" class="d-flex gap-2" style="max-width: 420px">
+            <input id="subEmail" type="email" class="form-control bg-dark text-light" placeholder="Your email" required />
+            <button class="btn btn-gold" type="submit">Subscribe</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-md-4">
+            <h6 style="color: var(--gold)">Rock Paradise</h6>
+            <p class="small-muted">
+              Natural stones, ethically sourced. Join us in supporting
+              responsible craftsmanship.
+            </p>
+          </div>
+
+          <div class="col-md-4">
+            <h6>Quick links</h6>
+            <ul class="list-unstyled small-muted">
+              <li><a href="categories.html">Categories</a></li>
+              <li><a href="topselling.html">Top Selling</a></li>
+              <li><a href="gallery.html">Gallery</a></li>
+              <li><a href="offers.html">Offers</a></li>
+            </ul>
+          </div>
+
+          <div class="col-md-4">
+            <h6>Support</h6>
+            <ul class="list-unstyled small-muted">
+              <li><a href="faq.html">FAQ</a></li>
+              <li><a href="contact.html">Contact us</a></li>
+              <li><a href="sitemap.html">Sitemap</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="text-center mt-4 small-muted">
+          © <span id="year"></span> Rock Paradise — All rights reserved.
+        </div>
+      </div>
+    </footer>
+
+    <div class="info-bar py-2 text-light">
+      <div class="container d-flex justify-content-between flex-wrap align-items-center">
+        <div class="info-item"><strong>Date:</strong> <span id="infoDate"></span></div>
+        <div class="info-item"><strong>Time:</strong> <span id="infoTime"></span></div>
+        <div class="info-item"><strong>Location:</strong> <span id="infoLocation">Loading...</span></div>
+      </div>
+    </div>
+
+
+    <!-- Page JS: products, filters, mobile filter toggle, subscribe -->
+    <script>
+      /* ---------- Sample dataset ---------- */
+      const PRODUCTS = [
+        {
+          id: 1,
+          name: "Elegant Ruby Necklace",
+          category: "Ruby",
+          brand: "Tiffany",
+          color: "Red",
+          size: "Medium",
+          rating: 5,
+          price: 349,
+          img: "./images/Ruby-necklace.jpg",
+          top: true,
+        },
+        {
+          id: 2,
+          name: "Blue Sapphire Ring",
+          category: "Sapphire",
+          brand: "Swarovski",
+          color: "Blue",
+          size: "Small",
+          rating: 4.5,
+          price: 199,
+          img: "./images/BlueSapphireRing.jpg",
+          top: true,
+        },
+        {
+          id: 3,
+          name: "Elegant Emerald Bracelet",
+          category: "Emerald",
+          brand: "Pandora",
+          color: "Green",
+          size: "Large",
+          rating: 4.2,
+          price: 129,
+          img: "./images/EmeraldBracelet.jpg",
+          top: true,
+        },
+        {
+          id: 4,
+          name: "Diamond Pendant",
+          category: "Diamond",
+          brand: "Tiffany",
+          color: "White",
+          size: "Large",
+          rating: 5,
+          price: 599,
+          img: "./images/diamondpendent.jpeg",
+          top: true,
+        },
+        {
+          id: 5,
+          name: "Rose Quartz Tumble Set",
+          category: "Quartz",
+          brand: "Local",
+          color: "Pink",
+          size: "Small",
+          rating: 4.5,
+          price: 18,
+          img: "./images/Rose Quartz Tumbles.jpeg",
+          top: false,
+        },
+        {
+          id: 6,
+          name: "Amethyst Tower",
+          category: "Quartz",
+          brand: "Pandora",
+          color: "Purple",
+          size: "Large",
+          rating: 4.6,
+          price: 89,
+          img: "./images/Amethyst Tower (Large).jpeg",
+          top: false,
+        },
+        {
+          id: 7,
+          name: "Moonstone Sphere",
+          category: "Crystal",
+          brand: "Local",
+          color: "White",
+          size: "Small",
+          rating: 4.1,
+          price: 39,
+          img: "./images/Moonstone Sphere.jpeg",
+          top: false,
+        },
+        {
+          id: 8,
+          name: "Kyanite Blade Necklace",
+          category: "Crystal",
+          brand: "Pandora",
+          color: "Blue",
+          size: "Large",
+          rating: 4.5,
+          price: 69,
+          img: "./images/Kyanite Blade.jpeg",
+          top: true,
+        },
+        {
+          id: 9,
+          name: "Selenite Tower",
+          category: "Crystal",
+          brand: "Swarovski",
+          color: "Clear",
+          size: "Large",
+          rating: 4.0,
+          price: 29,
+          img: "./images/Selenite Tower.jpeg",
+          top: false,
+        },
+        {
+          id: 10,
+          name: "Aquamarine Slice",
+          category: "Crystal",
+          brand: "OceanGems",
+          color: "Blue",
+          size: "Small",
+          rating: 4.6,
+          price: 35,
+          img: "./images/Aquamarine Slice.jpeg",
+          top: true
+
+        },
+        {
+          id: 11,
+          name: "Black Tourmaline Tower",
+          category: "Crystal",
+          brand: "EarthEssence",
+          color: "Black",
+          size: "Large",
+          rating: 4.3,
+          price: 55,
+          img: "./images/Black Tourmaline Tower.webp",
+          top: false
+        },
+        {
+          id: 12,
+          name: "Amethyst Cluster",
+          category: "Crystal",
+          brand: "GemSphere",
+          color: "Purple",
+          size: "Medium",
+          rating: 4.5,
+          price: 45,
+          img: "./images/Amethyst Cluster.jpeg",
+          top: false
+        },
+      ];
+      // ======================= PRODUCT FILTER & VIEW SYSTEM =======================
+
+      // --- DOM ELEMENTS ---
+      const productGrid = document.getElementById("productGrid");
+      const resultCount = document.getElementById("resultCount");
+      const loadMoreBtn = document.getElementById("loadMore");
+      const showLessBtn = document.getElementById("showLess");
+      const sizeSelect = document.getElementById("sizeFilter");
+      const ratingSelect = document.getElementById("ratingFilter");
+      const chips = Array.from(document.querySelectorAll(".chip"));
+
+      // --- HELPER FUNCTION: Get selected brand checkboxes ---
+      const brandChecks = () =>
+        Array.from(document.querySelectorAll(".brand-check:checked")).map(
+          (n) => n.value
+        );
+
+      // --- VARIABLES TO TRACK STATE ---
+      let shownCount = 6; // how many products to show initially
+      let activeColor = ""; // which color filter is active
+      let currentFiltered = []; // currently filtered product list
+
+      // --- PRICE FORMATTER ---
+      function formatPrice(n) {
+        return "$" + Number(n).toFixed(2);
+      }
+
+      // --- MAIN RENDER FUNCTION ---
+      function render(list) {
+        productGrid.innerHTML = "";
+
+        // show only the number of items up to "shownCount"
+        const slice = list.slice(0, shownCount);
+
+        // if nothing matches
+        if (slice.length === 0) {
+          productGrid.innerHTML = `
+        <div class="col-12">
+          <div class="panel text-center text-warning">
+            No products match the selected filters.
+          </div>
+        </div>`;
+          resultCount.innerText = 0;
+          loadMoreBtn.style.display = "none";
+          showLessBtn.style.display = "none";
+          return;
+        }
+
+        // loop through each product and create its card
+        slice.forEach((p) => {
+          const col = document.createElement("div");
+          col.className = "col-12 col-sm-6 col-md-4 mb-3";
+
+          col.innerHTML = `
+        <article class="product-card panel">
+          <img src="${p.img}" alt="${p.name}">
+          <div class="product-meta">
+            <div class="d-flex justify-content-between align-items-start">
+              <div>
+                <h6 style="color:var(--gold)">${p.name}</h6>
+                <div class="small-muted">${p.brand} • ${p.category} • ${p.size}</div>
+              </div>
+              <div class="text-end">
+                <div class="price">${formatPrice(p.price)}</div>
+                <div class="small-muted">${p.rating} ★</div>
+              </div>
+            </div>
+            <div class="d-flex gap-2 mt-3">
+              <button class="btn btn-gold btn-sm addCartBtn" data-id="${p.id}">
+                Add to cart
+              </button>
+              <button class="btn btn-outline-light btn-sm quickViewBtn" data-id="${p.id}">
+                Quick view
+              </button>     
+            </div>
+          </div>
+        </article>
+      `;
+
+          productGrid.appendChild(col);
+        });
+
+        // show result count
+        resultCount.innerText = list.length;
+
+        // --- QUICK VIEW POPUP FUNCTIONALITY ---
+        // --- QUICK VIEW POPUP FUNCTIONALITY --- 
+        document.body.addEventListener("click", (e) => {
+          // QUICK VIEW BUTTON
+          const qvBtn = e.target.closest(".quickViewBtn");
+          if (qvBtn) {
+            const id = Number(qvBtn.dataset.id);
+            const p = PRODUCTS.find((x) => x.id === id);
+            if (!p) return;
+
+            // fill modal with product data
+            document.getElementById("qvTitle").innerText = p.name;
+            document.getElementById("qvImg").src = p.img;
+            document.getElementById("qvBrand").innerText = "Brand: " + p.brand;
+            document.getElementById("qvCat").innerText = "Category: " + p.category;
+            document.getElementById("qvDesc").innerText = p.desc;
+            document.getElementById("qvPrice").innerText = "$" + p.price.toFixed(2);
+            document.getElementById("qvRating").innerText = p.rating + " ★";
+
+            // show Bootstrap modal
+            const modal = new bootstrap.Modal(document.getElementById("quickView"));
+            modal.show();
+            return;
+          }
+
+
+          // ADD TO CART BUTTON
+          // const addBtn = e.target.closest(".addCartBtn");
+          // if (addBtn) {
+          //   const id = Number(addBtn.dataset.id);
+          //   const product = PRODUCTS.find((x) => x.id === id);
+
+          //   if (product) {
+          //     alert(" Added to cart: " + product.name);
+          //   } else {
+          //     alert("Product not found!");
+          //   }
+          // }
+        });
+
+
+        document.body.addEventListener("click", (e) => {
+          if (e.target.matches(".addCartBtn")) {
+            const id = Number(e.target.getAttribute("data-id"));
+            const product = PRODUCTS.find((x) => x.id === id);
+            alert("Added to cart (demo): " + product.name);
+          }
+        });
+
+        //   document.body.addEventListener("click", (e) => {
+        //     const btn = e.target.closest(".quickViewBtn");
+        //     if (!btn) return;
+
+        //     const id = Number(btn.dataset.id);
+        //     const p = PRODUCTS.find((x) => x.id === id);
+        //     if (!p) return;
+
+        //     // fill modal with product data
+        //     document.getElementById("qvTitle").innerText = p.name;
+        //     document.getElementById("qvImg").src = p.img;
+        //     document.getElementById("qvBrand").innerText = "Brand: " + p.brand;
+        //     document.getElementById("qvCat").innerText = "Category: " + p.category;
+        //     document.getElementById("qvDesc").innerText = p.desc;
+        //     document.getElementById("qvPrice").innerText = formatPrice(p.price);
+        //     document.getElementById("qvRating").innerText = p.rating + " ★";
+
+        //     // show the Bootstrap modal
+        //     const modal = new bootstrap.Modal(document.getElementById("quickView"));
+        //     modal.show();
+        //   });
+
+        //   let cartCount = 0;
+
+        // document.body.addEventListener("click", (e) => {
+        //   const btn = e.target.closest(".addCartBtn");
+        //   if (!btn) return;
+
+        //   const id = Number(btn.dataset.id);
+        //   const product = PRODUCTS.find((x) => x.id === id);
+
+        //   if (product) {
+        //     cartCount++;
+        //     document.getElementById("cartCount").innerText = cartCount;
+        //     alert("Added to cart: " + product.name);
+        //   }
+        // });
+
+
+        // --- BUTTON VISIBILITY LOGIC ---
+        if (shownCount >= list.length) {
+          loadMoreBtn.style.display = "none";
+          showLessBtn.style.display = list.length > 6 ? "inline-block" : "none";
+        } else {
+          loadMoreBtn.style.display = "inline-block";
+          showLessBtn.style.display = "none";
+        }
+      }
+
+      // --- APPLY FILTERS FUNCTION ---
+      function applyFilters() {
+        const selectedBrands = brandChecks();
+        const selectedSize = sizeSelect.value;
+        const minRating = ratingSelect.value ? Number(ratingSelect.value) : 0;
+
+        let filtered = PRODUCTS.slice();
+
+        // apply brand filter
+        if (selectedBrands.length)
+          filtered = filtered.filter((p) => selectedBrands.includes(p.brand));
+
+        // apply size filter
+        if (selectedSize) filtered = filtered.filter((p) => p.size === selectedSize);
+
+        // apply color filter
+        if (activeColor) filtered = filtered.filter((p) => p.color === activeColor);
+
+        // apply rating filter
+        if (minRating) filtered = filtered.filter((p) => p.rating >= minRating);
+
+        // sort top products first
+        filtered.sort((a, b) => (b.top ? 1 : 0) - (a.top ? 1 : 0));
+
+        currentFiltered = filtered;
+        shownCount = 6;
+        render(currentFiltered);
+      }
+
+      // --- COLOR CHIPS FILTER ---
+      chips.forEach((chip) => {
+        chip.addEventListener("click", () => {
+          chips.forEach((c) => c.classList.remove("active"));
+          chip.classList.add("active");
+          activeColor = chip.getAttribute("data-color") || "";
+          applyFilters();
+        });
+      });
+
+      // --- BRAND / SIZE / RATING FILTER EVENTS ---
+      document.querySelectorAll(".brand-check").forEach((cb) =>
+        cb.addEventListener("change", applyFilters)
+      );
+      sizeSelect.addEventListener("change", applyFilters);
+      ratingSelect.addEventListener("change", applyFilters);
+
+      // --- RESET FILTERS BUTTON ---
+      document.getElementById("resetFilters").addEventListener("click", () => {
+        document.querySelectorAll(".brand-check").forEach((cb) => (cb.checked = false));
+        sizeSelect.value = "";
+        ratingSelect.value = "";
+        chips.forEach((c) => c.classList.remove("active"));
+        activeColor = "";
+        shownCount = 6;
+
+        // reset to all products (sorted)
+        currentFiltered = PRODUCTS.slice().sort(
+          (a, b) => (b.top ? 1 : 0) - (a.top ? 1 : 0)
+        );
+
+        render(currentFiltered);
+      });
+
+      // --- LOAD MORE & SHOW LESS BUTTONS ---
+      loadMoreBtn.addEventListener("click", () => {
+        shownCount += 6;
+        render(currentFiltered);
+      });
+
+      showLessBtn.addEventListener("click", () => {
+        shownCount = 6;
+        render(currentFiltered);
+      });
+
+      // --- INITIALIZATION ---
+      document.addEventListener("DOMContentLoaded", () => {
+        document.getElementById("year").innerText = new Date().getFullYear();
+
+        // set default active color (if any)
+        const anyChip = chips.find((c) => c.getAttribute("data-color") === "");
+        if (anyChip) anyChip.classList.add("active");
+
+        // initial render with all products sorted
+        currentFiltered = PRODUCTS.slice().sort(
+          (a, b) => (b.top ? 1 : 0) - (a.top ? 1 : 0)
+        );
+        render(currentFiltered);
+      });
+
+    </script>
+    <script src="./js/script.js"></script>
+    <script src="./js/visitorcount.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+
+  </html>

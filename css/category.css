@@ -1,0 +1,28 @@
+
+    .filters {
+      background-color: #000;
+      border-radius: 10px;
+      padding: 20px;
+    }
+    .filter-label { color: #d4af37; font-weight: 600; margin-top: 10px; }
+
+    .product-card {
+      background-color: #1a1a1a;
+      border: 1px solid #333;
+      border-radius: 10px;
+      transition: 0.3s;
+    }
+    .product-card:hover {
+      transform: scale(1.03);
+      border-color: #d4af37;
+    }
+    .product-card img {
+      border-top-left-radius: 10px;
+      border-top-right-radius: 10px;
+      height: 200px;
+      object-fit: cover;
+    }
+    .rating {
+      color: #d4af37;
+    }
+ 

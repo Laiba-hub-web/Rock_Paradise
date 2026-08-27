@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>FAQ — Rock Paradise</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/faqs.css">
+    <link rel="stylesheet" href="../css/style.css">
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-dark">
+      <div class="container">
+        <a
+          class="navbar-brand brand"
+          href="../index.html"
+          aria-label="Rock Paradise home"
+        >
+          <svg
+            width="30"
+            height="30"
+            viewBox="0 0 24 24"
+            fill="none"
+            aria-hidden="true"
+          >
+            <path
+              d="M12 2L15 8L22 9L17 14L18 21L12 18L6 21L7 14L2 9L9 8L12 2Z"
+              fill="#d4af37"
+            />
+          </svg>
+          Rock Paradise
+        </a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navMain"
+          aria-controls="navMain"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navMain">
+          <ul class="navbar-nav ms-auto align-items-lg-center">
+            <li class="nav-item">
+              <a class="nav-link" href="../index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./category.html">Categories</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./gallery.html">Gallery</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./offer.html">Offers</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./topselling.html">Top Selling</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="./faqs.html">FAQs</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./sitemap.html">Sitemap</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./about.html">About Us</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./contact.html">Contact</a>
+            </li>
+          </ul>
+          <div class="visitor-counter">
+              <i class="fa fa-eye"></i>
+              <span id="visitorCount">0</span> Visitors
+            </div>
+        </div>
+      </div>
+    </nav>
+    <header class="py-4">
+      <div class="container">
+        <h2 class="section-title">Frequently Asked Questions</h2>
+        <p class="small-muted">
+          Answers to common questions about ordering, shipping, returns, and
+          authenticity.
+        </p>
+      </div>
+    </header>
+
+    <main class="container mb-5">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <div class="panel">
+            <h6 style="color: var(--gold)">Search FAQs</h6>
+            <div class="faq-search">
+              <input
+                id="faqSearch"
+                class="form-control form-control-dark"
+                placeholder="Search questions..."
+              />
+            </div>
+            <hr class="my-3" />
+            <h6 style="color: var(--gold)">Categories</h6>
+            <ul class="list-unstyled small-muted">
+              <li>
+                <a
+                  href="#"
+                  class="text-decoration-none small-muted faq-filter"
+                  data-cat="orders"
+                  >Orders</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-decoration-none small-muted faq-filter"
+                  data-cat="shipping"
+                  >Shipping</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-decoration-none small-muted faq-filter"
+                  data-cat="returns"
+                  >Returns</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-decoration-none small-muted faq-filter"
+                  data-cat="authenticity"
+                  >Authenticity</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="col-lg-8">
+          <div class="panel">
+            <div class="accordion" id="faqAcc">
+              <!-- FAQ items will be rendered here -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <span id="faqYear"></span>
+    <!-- FOOTER -->
+    <footer>
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-md-4">
+            <h6 style="color: var(--gold)">Rock Paradise</h6>
+            <p class="small-muted">
+              Natural stones, ethically sourced. Join us in supporting
+              responsible craftsmanship.
+            </p>
+          </div>
+
+          <div class="col-md-4">
+            <h6>Quick links</h6>
+            <ul class="list-unstyled small-muted">
+              <li><a href="categories.html">Categories</a></li>
+              <li><a href="topselling.html">Top Selling</a></li>
+              <li><a href="gallery.html">Gallery</a></li>
+              <li><a href="offers.html">Offers</a></li>
+            </ul>
+          </div>
+
+          <div class="col-md-4">
+            <h6>Support</h6>
+            <ul class="list-unstyled small-muted">
+              <li><a href="faq.html">FAQ</a></li>
+              <li><a href="contact.html">Contact us</a></li>
+              <li><a href="sitemap.html">Sitemap</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="text-center mt-4 small-muted">
+          © <span id="year"></span> Rock Paradise — All rights reserved.
+        </div>
+      </div>
+    </footer>
+
+    <div class="info-bar py-2 text-light">
+      <div
+        class="container d-flex justify-content-between flex-wrap align-items-center"
+      >
+        <div class="info-item">
+          <strong>Date:</strong> <span id="infoDate"></span>
+        </div>
+        <div class="info-item">
+          <strong>Time:</strong> <span id="infoTime"></span>
+        </div>
+        <div class="info-item">
+          <strong>Location:</strong> <span id="infoLocation">Loading...</span>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      const FAQS = [
+        {
+          id: "q1",
+          cat: "orders",
+          q: "How do I place an order?",
+          a: "Select the product, add to cart and proceed to checkout. We accept major cards and PayPal.",
+        },
+        {
+          id: "q2",
+          cat: "orders",
+          q: "Can I cancel or change my order?",
+          a: "You can cancel within 2 hours of placing the order. Contact support with your order number.",
+        },
+        {
+          id: "q3",
+          cat: "shipping",
+          q: "What are the shipping times?",
+          a: "Domestic: 3-5 business days. International: 7-14 business days depending on destination.",
+        },
+        {
+          id: "q4",
+          cat: "shipping",
+          q: "Do you provide tracking?",
+          a: "Yes — all shipped orders include a tracking number emailed to you.",
+        },
+        {
+          id: "q5",
+          cat: "returns",
+          q: "What is your return policy?",
+          a: "30-day return on unopened/unsized items. Some gemstone jewelry may have special return terms.",
+        },
+        {
+          id: "q6",
+          cat: "authenticity",
+          q: "Are the stones genuine?",
+          a: "Yes. We source from vetted suppliers and provide certificates on selected high-value stones.",
+        },
+        {
+          id: "q7",
+          cat: "authenticity",
+          q: "How do you ensure ethical sourcing?",
+          a: "We work with vetted partners, support artisan co-ops, and use eco-friendly packaging where possible.",
+        },
+        {
+          id: "q8",
+          cat: "returns",
+          q: "How to start a return?",
+          a: "Contact support with order number and photos. We will guide you through the return label process.",
+        },
+      ];
+//Function: FAQs (Questions & Answers) ko page par dikhata hai
+function renderFAQs(list) {
+  const faqContainer = document.getElementById("faqAcc"); // accordion container
+  faqContainer.innerHTML = ""; // purane FAQs clear kar do
+
+  // Har FAQ object ke liye ek accordion item banao
+  list.forEach((faq, index) => {
+    const item = document.createElement("div");
+    item.className = "accordion-item";
+
+    // FAQ ka structure (Bootstrap accordion)
+    item.innerHTML = `
+      <h2 class="accordion-header" id="header-${faq.id}">
+        <button class="accordion-button ${index ? "collapsed" : ""}" 
+                type="button" 
+                data-bs-toggle="collapse" 
+                data-bs-target="#${faq.id}">
+          ${faq.q}
+        </button>
+      </h2>
+      <div id="${faq.id}" 
+           class="accordion-collapse collapse ${index ? "" : "show"}" 
+           data-bs-parent="#faqAcc">
+        <div class="accordion-body">${faq.a}</div>
+      </div>
+    `;
+
+    // accordion item ko container me add karo
+    faqContainer.appendChild(item);
+  });
+}
+
+/* Function: FAQ search aur category filter apply karne ke liye */
+function applyFAQFilter(searchTerm, category) {
+  // FAQS ek global array hai jisme saare FAQs ka data hota hai
+  let filteredFAQs = FAQS.slice(); // copy of all FAQs
+
+  // Category filter
+  if (category) {
+    filteredFAQs = filteredFAQs.filter((faq) => faq.cat === category);
+  }
+
+  //  Search filter (question + answer dono me search karega)
+  if (searchTerm) {
+    const lowerTerm = searchTerm.toLowerCase();
+    filteredFAQs = filteredFAQs.filter((faq) =>
+      (faq.q + " " + faq.a).toLowerCase().includes(lowerTerm)
+    );
+  }
+
+  // filtered FAQs ko render karo
+  renderFAQs(filteredFAQs);
+}
+
+/* Jab page load ho jaye tab ye sab chale */
+document.addEventListener("DOMContentLoaded", () => {
+  // Pehle saare FAQs show karo
+  renderFAQs(FAQS);
+
+  // SEARCH BOX EVENT — jaise hi user likhe, filter apply karo
+  document.getElementById("faqSearch").addEventListener("input", (event) => {
+    applyFAQFilter(event.target.value, null); // sirf search filter
+  });
+
+  // CATEGORY FILTER BUTTONS (jaise “General”, “Payments”, etc.)
+  document.querySelectorAll(".faq-filter").forEach((button) => {
+    button.addEventListener("click", (event) => {
+      event.preventDefault(); // page reload na ho
+      const selectedCategory = button.getAttribute("data-cat");
+      const searchText = document.getElementById("faqSearch").value || "";
+      applyFAQFilter(searchText, selectedCategory); // dono filters apply
+    });
+  });
+});
+    </script>
+     <script src="../js/script.js"></script>
+  <script src="../js/visitorcount.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
